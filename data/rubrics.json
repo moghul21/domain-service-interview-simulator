@@ -1,0 +1,53 @@
+{
+  "domain": "hospitality",
+  "criteria": [
+    {
+      "name": "clarity",
+      "weight": 0.20,
+      "description": "Articulateness, grammar, and ease of understanding. The answer is coherent, direct, and avoids excessive fillers or confusing language.",
+      "score_guidelines": {
+        "1": "Extremely confusing, incoherent, or unstructured grammar.",
+        "2": "Difficult to follow with multiple pauses, fillers, or broken thoughts.",
+        "3": "Understandable but has minor clarity or flow issues.",
+        "4": "Clear, fluent, and well-articulated.",
+        "5": "Exceptionally articulate, engaging, and professional delivery."
+      }
+    },
+    {
+      "name": "relevance",
+      "weight": 0.30,
+      "description": "Directly answers the interview question asked. The candidate addresses all parts of the prompt without drifting off-topic.",
+      "score_guidelines": {
+        "1": "Completely off-topic or fails to answer the question at all.",
+        "2": "Addresses only a minor part of the question; mostly irrelevant information.",
+        "3": "Addresses the question but lacks details or includes unnecessary digressions.",
+        "4": "Directly and fully answers all components of the question.",
+        "5": "Answers the prompt perfectly, highlighting highly relevant professional examples."
+      }
+    },
+    {
+      "name": "structure",
+      "weight": 0.20,
+      "description": "Logical organization of the response. For behavioral questions, uses the STAR method (Situation, Task, Action, Result). For situational/operational questions, shows clear step-by-step reasoning.",
+      "score_guidelines": {
+        "1": "Unstructured, chaotic flow of thoughts.",
+        "2": "Vague structure; missing major parts of the STAR model or step-by-step logic.",
+        "3": "Basic structure present (e.g. has a beginning, middle, and end) but could be tighter.",
+        "4": "Well-structured response; clearly outlines situation, actions, and results.",
+        "5": "Flawless structure that builds a compelling narrative, leaving no loose ends."
+      }
+    },
+    {
+      "name": "domain_knowledge",
+      "weight": 0.30,
+      "description": "Demonstrates specific hospitality knowledge, procedures, guest relations techniques, compliance standards, and correct professional terminology.",
+      "score_guidelines": {
+        "1": "Shows no understanding of hospitality best practices or standards.",
+        "2": "Possesses very basic customer service knowledge, lacks professional hospitality depth.",
+        "3": "Shows standard hospitality knowledge but relies on generic customer service answers.",
+        "4": "Strong grasp of professional hospitality procedures, terminology, and policies.",
+        "5": "Outstanding expertise, referencing advanced service recovery models, security/safety compliance, or high-end standards."
+      }
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "hosp_01",
+    "category": "behavioral",
+    "question": "Describe a time when you had to deal with an extremely upset or irate guest. How did you resolve the situation and turn their experience around?",
+    "ideal_points": [
+      "Remained calm, listened actively without interrupting, and showed empathy.",
+      "Acknowledged the guest's frustration and apologized sincerely on behalf of the establishment.",
+      "Offered a practical, immediate solution or service recovery (e.g., room upgrade, complimentary meal).",
+      "Followed up to ensure the guest was satisfied with the outcome."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_02",
+    "category": "operations",
+    "question": "A guest arrives to check in, but you find that their room is not ready yet, and they are early. How would you handle this to keep them comfortable?",
+    "ideal_points": [
+      "Welcomed the guest and checked the reservation status.",
+      "Explained the situation politely without making excuses.",
+      "Offered to store their luggage and provided access to amenities (lobby bar, lounge, pool).",
+      "Provided an estimated wait time and offered to text/call them when the room is ready."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_03",
+    "category": "customer-service",
+    "question": "A guest asks for local restaurant recommendations that are family-friendly. How do you go about giving a personalized recommendation?",
+    "ideal_points": [
+      "Asked clarifying questions about their preferences, budget, or dietary restrictions.",
+      "Provided specific, accurate recommendations close to the hotel.",
+      "Offered to help with reservations or directions.",
+      "Showcased local knowledge and enthusiasm."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_04",
+    "category": "behavioral",
+    "question": "Tell me about a time you noticed a safety or hygiene hazard in your work area. What actions did you take?",
+    "ideal_points": [
+      "Identified the specific hazard immediately.",
+      "Took prompt action to secure the area or resolve the issue temporarily.",
+      "Reported the hazard to supervisors or maintenance.",
+      "Suggested a long-term improvement or followed up to confirm resolution."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_05",
+    "category": "operations",
+    "question": "If the hotel is overbooked and a guest with a guaranteed reservation arrives, what steps do you take to 'walk' the guest?",
+    "ideal_points": [
+      "Apologized professionally and explained the situation clearly.",
+      "Arranged comparable accommodation at a nearby partner property.",
+      "Covered the cost of transportation and the first night's stay.",
+      "Offered compensation for the inconvenience (e.g., future free night, dining credit)."
+    ],
+    "suggested_duration": 120
+  },
+  {
+    "id": "hosp_06",
+    "category": "customer-service",
+    "question": "A guest complains that housekeeping did not clean their room properly. How do you handle this complaint?",
+    "ideal_points": [
+      "Apologized and validated their disappointment.",
+      "Offered immediate correction (sending housekeeping back up immediately).",
+      "Offered a gesture of goodwill (e.g., drink voucher or discount).",
+      "Followed up to ensure the recleaned room met their standards."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_07",
+    "category": "behavioral",
+    "question": "Describe a time when you went above and beyond to make a guest's stay memorable. What did you do and what was the result?",
+    "ideal_points": [
+      "Noticed a small detail (e.g., birthday, anniversary, special interest).",
+      "Took proactive initiative to prepare a surprise or personalized gift/service.",
+      "Delivered it with personal touch and warm greetings.",
+      "Impacted the guest's loyalty positively (e.g., positive review, thank you note)."
+    ],
+    "suggested_duration": 120
+  },
+  {
+    "id": "hosp_08",
+    "category": "operations",
+    "question": "How do you prioritize your tasks during a sudden rush at the front desk when phones are ringing, guests are waiting, and checkout is occurring?",
+    "ideal_points": [
+      "Acknowledged guests waiting in line to show they are seen.",
+      "Focused on the face-to-face guests first while politely asking callers to hold.",
+      "Delegated tasks to colleagues if available, keeping calm under pressure.",
+      "Maintained a methodical speed rather than rushing and making errors."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_09",
+    "category": "customer-service",
+    "question": "A guest has dietary restrictions (e.g., gluten-free, vegan) and is unsure about the menu options. How do you assist them?",
+    "ideal_points": [
+      "Listened carefully to their specific dietary restrictions and allergies.",
+      "Consulted with the kitchen chef/staff to verify safe ingredients.",
+      "Offered customized or alternative options clearly and reassuringly.",
+      "Checked in later to confirm they enjoyed their meal."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_10",
+    "category": "behavioral",
+    "question": "Tell me about a time you disagreed with a colleague on how to handle a customer service situation. How did you resolve it?",
+    "ideal_points": [
+      "Discussed the matter privately and professionally, keeping focus on the guest.",
+      "Listened to the colleague's perspective and shared own reasoning.",
+      "Focused on a solution that prioritized guest satisfaction and hotel policies.",
+      "Maintained a good working relationship afterward."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_11",
+    "category": "operations",
+    "question": "What is your procedure for verifying guest identities and payment methods during check-in, and why is this important?",
+    "ideal_points": [
+      "Requested a government-issued photo ID and matching credit card.",
+      "Confirmed the name matches the reservation system.",
+      "Explained that it protects the guest against identity theft and prevents payment fraud.",
+      "Handled the physical documents securely."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_12",
+    "category": "customer-service",
+    "question": "A guest calls down at midnight complaining about noise from the adjacent room. What action do you take?",
+    "ideal_points": [
+      "Apologized for the disruption to their sleep immediately.",
+      "Contacted the noisy room politely to request they lower the volume.",
+      "Offered to move the complaining guest to a quieter room if noise persists.",
+      "Logged the incident for morning shift follow-up."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_13",
+    "category": "behavioral",
+    "question": "Describe a situation where you had to quickly learn a new technology or system at work. How did you manage it?",
+    "ideal_points": [
+      "Took initiative to learn (reading guides, asking questions).",
+      "Practiced during slow hours or breaks.",
+      "Asked for feedback from experienced peers.",
+      "Became proficient and maintained operational efficiency."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_14",
+    "category": "operations",
+    "question": "Housekeeping reports a room has damage (e.g., stained carpet, broken lamp) after a guest checks out. How do you handle this?",
+    "ideal_points": [
+      "Documented the damage with photos and reports.",
+      "Checked guest profile and reservation details.",
+      "Contacted management to discuss charging the security deposit.",
+      "Emailed or called the guest professionally to explain the charges and evidence."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_15",
+    "category": "customer-service",
+    "question": "An VIP guest makes a last-minute request for tickets to a fully-booked event. How do you handle this request?",
+    "ideal_points": [
+      "Acknowledged the request warmly and set realistic expectations.",
+      "Utilized hotel contacts, local ticket brokers, or concierge networks.",
+      "Offered compelling alternative events/options if tickets were impossible.",
+      "Kept the guest updated regularly on progress."
+    ],
+    "suggested_duration": 120
+  },
+  {
+    "id": "hosp_16",
+    "category": "behavioral",
+    "question": "Describe a time when you made a mistake on the job. How did you handle it, and what did you learn?",
+    "ideal_points": [
+      "Admitted the mistake promptly to supervisors rather than hiding it.",
+      "Took immediate corrective action to minimize negative impact.",
+      "Developed a plan/checklist to prevent repeating the mistake.",
+      "Learned value in double-checking work."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_17",
+    "category": "operations",
+    "question": "During checkout, a guest disputes a minibar charge on their bill, claiming they did not consume the items. How do you handle this?",
+    "ideal_points": [
+      "Avoided arguing or accusing the guest.",
+      "Offered to remove the charge immediately as a gesture of trust (if amount is small).",
+      "Explained that minibar sensors can occasionally mistrigger.",
+      "Thanked them for bringing it to attention and updated the folio."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_18",
+    "category": "customer-service",
+    "question": "A guest is staying at your hotel to celebrate a special occasion but has had multiple small issues (late room service, broken remote). How do you salvage their stay?",
+    "ideal_points": [
+      "Empathized with their frustration, noting the compounding effect of minor issues.",
+      "Coordinated with housekeeping/maintenance for immediate remote repair.",
+      "Offered a substantial apology gift (complimentary bottle, meal, or points).",
+      "Had a manager personally check in with them later to ensure excellence."
+    ],
+    "suggested_duration": 120
+  },
+  {
+    "id": "hosp_19",
+    "category": "behavioral",
+    "question": "Tell me about a time you had to adapt quickly to a sudden change in hotel policies or procedures. How did you adapt?",
+    "ideal_points": [
+      "Maintained a positive attitude towards the change.",
+      "Focused on understanding the reasons behind the change.",
+      "Adjusted daily workflow to incorporate the new procedure.",
+      "Supported other team members in adapting."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_20",
+    "category": "operations",
+    "question": "A medical emergency is reported in the hotel lobby. What are your immediate actions?",
+    "ideal_points": [
+      "Assessed the situation and called emergency services (911) immediately.",
+      "Administered basic first aid/CPR if trained and safe to do so.",
+      "Alerted security, management, and cleared the path for responders.",
+      "Documented the incident thoroughly."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_21",
+    "category": "customer-service",
+    "question": "A guest wants to check out late because their flight is in the evening. The hotel is fully booked for arrivals today. How do you respond?",
+    "ideal_points": [
+      "Checked occupancy levels and incoming reservations.",
+      "Explained the high arrival rate and limitation on the specific room.",
+      "Offered a complimentary late checkout for a shorter time (e.g. 1 hour).",
+      "Offered luggage storage, access to the hotel lobby/café, or fitness center for the day."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_22",
+    "category": "behavioral",
+    "question": "Describe a situation where you had to work with a teammate who wasn't pulling their weight. How did you handle it?",
+    "ideal_points": [
+      "Approached them privately and constructively without accusing.",
+      "Offered help and checked if they were experiencing any bottlenecks.",
+      "Divided tasks clearly to ensure the front desk operation succeeded.",
+      "Kept communication open and professional."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_23",
+    "category": "operations",
+    "question": "What steps do you take when a guest reports that they lost a valuable item (e.g., a watch) in their room after checking out?",
+    "ideal_points": [
+      "Took detailed notes (description, room number, dates of stay).",
+      "Checked Lost and Found database and contacted Housekeeping immediately.",
+      "Secured the item if found and arranged return delivery/pickup.",
+      "Promised to call the guest back with an update within a specific timeframe."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_24",
+    "category": "customer-service",
+    "question": "A guest is checking in and mentions it is their first time in the city. How do you make them feel welcome and oriented?",
+    "ideal_points": [
+      "Welcomed them enthusiastically, acknowledging their first-time visit.",
+      "Provided a physical or digital map highlighting hotel amenities.",
+      "Offered brief, essential advice on transportation and popular local sights.",
+      "Reassured them that the desk is available 24/7 for help."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_25",
+    "category": "behavioral",
+    "question": "Tell me about a time you noticed a process at your workplace that was inefficient. How did you improve it?",
+    "ideal_points": [
+      "Identified the specific bottleneck (e.g., keycard coding, receipt printing).",
+      "Proposed a streamlined alternative to management.",
+      "Helped implement the new workflow.",
+      "Measured improvements in check-in speed or guest feedback."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_26",
+    "category": "operations",
+    "question": "A guest complains that the Wi-Fi is slow and they have an important video conference in 10 minutes. How do you assist?",
+    "ideal_points": [
+      "Empathized with the urgency of their meeting.",
+      "Offered basic troubleshooting steps (reconnect, premium Wi-Fi code).",
+      "Arranged for them to use a quiet meeting room or business center wired network.",
+      "Contacted IT support for immediate check of their room router."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_27",
+    "category": "customer-service",
+    "question": "A family arrives with a dog and wants to check in. The hotel is strictly non-pet-friendly, but they claim it is a service animal. How do you handle this?",
+    "ideal_points": [
+      "Remained polite and professional, keeping ADA guidelines in mind.",
+      "Asked the two permitted questions under ADA: Is the dog a service animal required because of a disability? What work or task has the dog been trained to perform?",
+      "Did not ask for documentation or demand demonstration of the task.",
+      "Welcomed the service animal without extra fees."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_28",
+    "category": "behavioral",
+    "question": "Describe a time when you received negative feedback from a guest or manager. How did you react and what changes did you make?",
+    "ideal_points": [
+      "Listened with an open mind without becoming defensive.",
+      "Acknowledged the validity of their observations.",
+      "Reflected on behavior and made concrete changes in daily routines.",
+      "Shared progress with manager to demonstrate growth."
+    ],
+    "suggested_duration": 90
+  },
+  {
+    "id": "hosp_29",
+    "category": "operations",
+    "question": "What is the procedure for handling a guest who wishes to pay for their stay in cash, and what precautions must be taken?",
+    "ideal_points": [
+      "Requested a credit card for incidentals authorization at check-in.",
+      "Collected the full amount of room and tax at check-in.",
+      "Stored cash securely in the drawer and issued a clear receipt.",
+      "Completed standard log entries."
+    ],
+    "suggested_duration": 60
+  },
+  {
+    "id": "hosp_30",
+    "category": "customer-service",
+    "question": "A guest complains that their room smells of smoke, but the hotel is 100% smoke-free. How do you address the situation?",
+    "ideal_points": [
+      "Apologized and validated that a fresh room environment is essential.",
+      "Assigned them to a new, fresh room immediately.",
+      "Dispatched housekeeping or inspections to the smoking room.",
+      "Noted the incident to potentially charge the smoking cleaning fee to the prior guest."
+    ],
+    "suggested_duration": 90
+  }
+]
