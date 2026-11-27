@@ -4,6 +4,7 @@ from typing import Dict, Any, List
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
 
@@ -27,8 +28,11 @@ class LLMScoringResult(BaseModel):
 
 def get_llm():
     """
-    Retrieves the ChatOpenAI client if API key is active.
+    Retrieves the ChatGoogleGenerativeAI or ChatOpenAI client if an API key is active.
     """
+    gemini_key = os.getenv("GEMINI_API_KEY")
+    if gemini_key and gemini_key != "your-gemini-api-key-here" and len(gemini_key.strip()) > 0:
+        return ChatGoogleGenerativeAI(model="gemini-3.8-flash", temperature=0.2, google_api_key=gemini_key)
     api_key = os.getenv("OPENAI_API_KEY")
     if api_key and api_key != "your-openai-api-key-here" and len(api_key.strip()) > 0:
         return ChatOpenAI(model="gpt-4o-mini", temperature=0.2, openai_api_key=api_key)

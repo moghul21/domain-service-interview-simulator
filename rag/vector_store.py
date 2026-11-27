@@ -4,6 +4,7 @@ from typing import List, Dict, Any
 from dotenv import load_dotenv
 from langchain_core.documents import Document
 from langchain_openai import OpenAIEmbeddings
+from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_community.vectorstores import Chroma
 
 # Load env variables
@@ -14,9 +15,12 @@ COLLECTION_NAME = "hospitality_questions"
 
 def get_embeddings_model():
     """
-    Returns OpenAIEmbeddings if API key is present,
+    Returns GoogleGenerativeAIEmbeddings or OpenAIEmbeddings if an API key is present,
     otherwise returns a mock embedding class for test environment robustness.
     """
+    gemini_key = os.getenv("GEMINI_API_KEY")
+    if gemini_key and gemini_key != "your-gemini-api-key-here" and len(gemini_key.strip()) > 0:
+        return GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001", google_api_key=gemini_key)
     api_key = os.getenv("OPENAI_API_KEY")
     if api_key and api_key != "your-openai-api-key-here" and len(api_key.strip()) > 0:
         return OpenAIEmbeddings(openai_api_key=api_key)
